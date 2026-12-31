@@ -187,7 +187,6 @@ Through this project, I explored:
 **Darshana Bedse**
 
 - GitHub: [@DarshanaBedse](https://github.com/DarshanaBedse)
-- LinkedIn: [Add your LinkedIn profile]
 
 ---
 
